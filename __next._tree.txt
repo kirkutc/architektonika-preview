@@ -14,4 +14,4 @@
 :HL["/architektonika-preview/_next/static/media/e93dad723b20f1c1-s.p.3psl0_mnhzy2y.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/architektonika-preview/_next/static/media/f60ca64f6f52eefb-s.p.03a2ea1r26czb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"nBL9FxNTr0WJJ0pSnHPfD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"XOv0Q51iD4BsxzCO2_hvs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

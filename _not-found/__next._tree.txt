@@ -1,4 +1,4 @@
 :HL["/architektonika-preview/_next/static/chunks/2vzfo_h1-7ku8.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"nBL9FxNTr0WJJ0pSnHPfD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"XOv0Q51iD4BsxzCO2_hvs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
