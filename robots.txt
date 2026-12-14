@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /logo/
+
+Sitemap: https://kirkutc.github.io/architektonika-preview/sitemap.xml
