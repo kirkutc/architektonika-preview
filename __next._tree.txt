@@ -1,5 +1,5 @@
 :HL["/architektonika-preview/_next/static/chunks/09ryroq7aqs3c.css","style"]
-:HL["/architektonika-preview/_next/static/chunks/36zrua8p0yhp_.css","style"]
+:HL["/architektonika-preview/_next/static/chunks/3_g9y9ot0wyeh.css","style"]
 :HL["/architektonika-preview/_next/static/media/01d6212a423b17a1-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/architektonika-preview/_next/static/media/01d917b2efda642a-s.p.0y1w0k24nk0rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/architektonika-preview/_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -19,4 +19,4 @@
 :HL["/architektonika-preview/_next/static/media/f60ca64f6f52eefb-s.p.03a2ea1r26czb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/architektonika-preview/_next/static/media/fdbf446d127afa2d-s.p.1xjn85gt7t6qs.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"ctmR2KCGPfxPBUnuPeR28","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"TzdYIdMwgsq3IlThVijEu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

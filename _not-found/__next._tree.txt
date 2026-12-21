@@ -1,5 +1,5 @@
 :HL["/architektonika-preview/_next/static/chunks/09ryroq7aqs3c.css","style"]
-:HL["/architektonika-preview/_next/static/chunks/36zrua8p0yhp_.css","style"]
+:HL["/architektonika-preview/_next/static/chunks/3_g9y9ot0wyeh.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"ctmR2KCGPfxPBUnuPeR28","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"TzdYIdMwgsq3IlThVijEu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
