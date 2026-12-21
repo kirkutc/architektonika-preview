@@ -1,4 +1,4 @@
-:HL["/architektonika-preview/_next/static/chunks/1gaadrg8i9y4a.css","style"]
+:HL["/architektonika-preview/_next/static/chunks/24f-6pmq8imgl.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"mhPrXxfEj0iP2nlnzmpNO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"O56H9hq75cYBcvcGddU5M","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
